@@ -1,10 +1,10 @@
 cask "unraid-drive" do
-  version "1.5.4,49"
-  sha256 "f999f95255d08d378a3f9c1d144ccb64d5365a6add85fdda0f35ef28cb6ce828"
+  version "1.5.5,50"
+  sha256 "291fdc39be88bb2b3eb0851f256d104a39f34d5e1f3c120d37094e080d98c66e"
 
   url "https://github.com/sidimam/unraid-drive/releases/download/v#{version.csv.first}-build#{version.csv.second}/Unraid-Drive-macOS.dmg"
   name "Unraid Drive"
-  desc "Unraid shares in the Finder sidebar (File Provider) with a menu bar panel, via unraid-gateway"
+  desc "Unraid shares in the Finder sidebar and a menu bar panel via unraid-gateway"
   homepage "https://github.com/sidimam/unraid-drive"
 
   livecheck do
@@ -26,16 +26,16 @@ cask "unraid-drive" do
   # swapping the bundle under a running extension leaves the Finder location in an error state.
   uninstall quit: "com.sdimambro.unraid-drive"
 
+  zap trash: [
+    "~/Library/Containers/com.sdimambro.unraid-drive",
+    "~/Library/Group Containers/group.com.sdimambro.unraid-drive",
+    "~/Library/Preferences/com.sdimambro.unraid-drive.plist",
+  ]
+
   caveats <<~EOS
     The app is quit for the upgrade: open Unraid Drive again afterwards (it checks the gateway
     and rebuilds its Finder locations by itself). After the first launch enable the extension under
     System Settings › General › Login Items & Extensions › File Providers → Unraid Drive.
     The server side is the unraid-gateway container (or `brew install sidimam/tap/unraid-gateway`).
   EOS
-
-  zap trash: [
-    "~/Library/Containers/com.sdimambro.unraid-drive",
-    "~/Library/Group Containers/group.com.sdimambro.unraid-drive",
-    "~/Library/Preferences/com.sdimambro.unraid-drive.plist",
-  ]
 end

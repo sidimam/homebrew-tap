@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-11-30
+- unraid-drive 1.5.5,50 (sha256 291fdc39…c66e, DMG firmato Developer ID G2 e notarizzato); `desc` accorciato sotto gli 80 caratteri e stanze `caveats`/`zap` riordinate per le regole attuali di `brew style`. Provato prima del push: `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito. README: versione 1.5.5 (build 50).
+
 ## 2026-11-16
 - Nuovo `changelog.md`: storia ricostruita dai commit (strumento `tools/changelog_da_git.sh` della cartella Claude); da qui in poi ogni commit aggiunge la sua voce in cima.
 
