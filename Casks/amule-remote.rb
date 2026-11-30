@@ -1,6 +1,6 @@
 cask "amule-remote" do
-  version "1.5.1,27"
-  sha256 "23c6e48e90b0cab60d408cb9ae7817dee2cd30f446c0916e09cf3fd882fabf82"
+  version "1.5.2,29"
+  sha256 "8265119b5cffe559ce371cfb6426e074aab37008d575ee22c90e876a2ba57f14"
 
   url "https://github.com/sidimam/AmuleRemote/releases/download/v#{version.csv.first}-build#{version.csv.second}/aMuleRemote-macOS.dmg"
   name "aMule Remote"
@@ -18,8 +18,8 @@ cask "amule-remote" do
     end
   end
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "aMule Remote.app"
 

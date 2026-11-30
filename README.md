@@ -4,7 +4,7 @@ Homebrew tap for the Mac builds of [aMule Remote](https://github.com/sidimam/Amu
 
 | Package | Type | Version | Install |
 |---|---|---|---|
-| [aMule Remote](https://github.com/sidimam/homebrew-tap/wiki/aMule-Remote) — remote control for an aMule (`amuled`) server | cask | 1.5.1 (build 27) | `brew install --cask sidimam/tap/amule-remote` |
+| [aMule Remote](https://github.com/sidimam/homebrew-tap/wiki/aMule-Remote) — remote control for an aMule (`amuled`) server | cask | 1.5.2 (build 29) | `brew install --cask sidimam/tap/amule-remote` |
 | [Unraid Drive](https://github.com/sidimam/homebrew-tap/wiki/Unraid-Drive) — Unraid shares in the Finder sidebar, menu bar panel | cask | 1.5.5 (build 50) | `brew install --cask sidimam/tap/unraid-drive` |
 | [unraid-gateway](https://github.com/sidimam/homebrew-tap/wiki/unraid-gateway) — authenticated file API and Unraid API proxy | formula | 0.18.1 | `brew install sidimam/tap/unraid-gateway` |
 
@@ -12,4 +12,4 @@ Update with `brew update && brew upgrade`. Requirements: macOS 14 Sonoma or late
 
 The gateway runs as a service: write `UNRAID_URL=http://<unraid-ip>` in `$(brew --prefix)/etc/unraid-gateway/env`, link the shares under `$(brew --prefix)/var/unraid-gateway/data`, then `brew services start unraid-gateway` (web UI on port 8484). On Unraid itself use the Docker container instead.
 
-**Documentation: [wiki](https://github.com/sidimam/homebrew-tap/wiki)** — one page per package, [Troubleshooting](https://github.com/sidimam/homebrew-tap/wiki/Troubleshooting) and [Maintainer notes](https://github.com/sidimam/homebrew-tap/wiki/Maintainer-notes). What's new in each release: the changelogs of [aMule Remote](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md), [Unraid Drive](https://github.com/sidimam/unraid-drive/blob/main/CHANGELOG.md) and [unraid-gateway](https://github.com/sidimam/unraid-gateway/wiki/Changelog).
+**Documentation: [wiki](https://github.com/sidimam/homebrew-tap/wiki)** — one page per package, [Troubleshooting](https://github.com/sidimam/homebrew-tap/wiki/Troubleshooting) and [Maintainer notes](https://github.com/sidimam/homebrew-tap/wiki/Maintainer-notes). What's new in each release: the changelogs of [aMule Remote](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md), [Unraid Drive](https://github.com/sidimam/unraid-drive/blob/main/CHANGELOG.md) and [unraid-gateway](https://github.com/sidimam/unraid-gateway/wiki/Changelog).
