@@ -5,6 +5,7 @@ senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, pe
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
 ## 2026-12-06
+- unraid-gateway 0.18.3 (tag v0.18.3, sha256 cf2441b7…a16e): livello di sicurezza nelle Impostazioni, CSP rigida. Provato prima del push: `brew style`, `brew audit --formula`, `brew fetch -s`. README: 0.18.3.
 - unraid-drive 1.5.6,51 (sha256 2f7d0246…981c, DMG firmato Developer ID G2 e notarizzato): release di sicurezza. Provato prima del push: `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito. README: 1.5.6 (build 51).
 - amule-remote 1.5.3,31 (sha256 324f6ebc…f6d0, DMG firmato Developer ID G2 e notarizzato): aggiornamento di sicurezza (password solo nel Portachiavi, configurazione iCloud cifrata). Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.3 (31), `spctl`: Notarized Developer ID), poi disinstallato e tap ripristinato; `brew style` senza avvisi, `brew audit --cask` pulito. README: versione 1.5.3 (build 31).
 - unraid-gateway 0.18.2 (tag v0.18.2, sha256 c994e29f…ec239): manutenzione di sicurezza (Go 1.27, x/crypto v0.60.0). Provato prima del push: `brew style` senza avvisi, `brew audit --formula` pulito, `brew fetch -s` (checksum ok); non installata sul Mac. README: versione 0.18.2.
