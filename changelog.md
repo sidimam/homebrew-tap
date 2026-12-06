@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-12-06
+- unraid-gateway 0.18.2 (tag v0.18.2, sha256 c994e29f…ec239): manutenzione di sicurezza (Go 1.27, x/crypto v0.60.0). Provato prima del push: `brew style` senza avvisi, `brew audit --formula` pulito, `brew fetch -s` (checksum ok); non installata sul Mac. README: versione 0.18.2.
+
 ## 2026-11-30
 - amule-remote 1.5.2,29 (sha256 8265119b…7f14, DMG firmato Developer ID G2 e notarizzato); stanze riordinate (`depends_on`) per le regole attuali di `brew style`. Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.2 (29), `spctl`: Notarized Developer ID), poi disinstallato e tap ripristinato; `brew style` senza avvisi, `brew audit --cask` pulito. README: versione 1.5.2 (build 29) e link al `changelog.md` di AmuleRemote.
 - unraid-drive 1.5.5,50 (sha256 291fdc39…c66e, DMG firmato Developer ID G2 e notarizzato); `desc` accorciato sotto gli 80 caratteri e stanze `caveats`/`zap` riordinate per le regole attuali di `brew style`. Provato prima del push: `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito. README: versione 1.5.5 (build 50).
