@@ -5,6 +5,7 @@ senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, pe
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
 ## 2026-12-07
+- unraid-gateway 0.18.5 (tag v0.18.5, sha256 bafc0c43…842e): memoria in uso calcolata come totale − disponibile. Provato prima del push: `brew style`. README e wiki: 0.18.5.
 - unraid-gateway 0.18.4 (tag v0.18.4, sha256 8aad386e…4c62): riepilogo del livello di sicurezza per Homepage (`GET /api/sicurezza/riepilogo`). Provato prima del push: `brew style`, `brew audit --formula`. README e wiki: 0.18.4.
 
 ## 2026-12-06
