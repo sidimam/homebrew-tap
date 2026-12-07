@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-12-07
+- unraid-gateway 0.18.4 (tag v0.18.4, sha256 8aad386e…4c62): riepilogo del livello di sicurezza per Homepage (`GET /api/sicurezza/riepilogo`). Provato prima del push: `brew style`, `brew audit --formula`. README e wiki: 0.18.4.
+
 ## 2026-12-06
 - unraid-gateway 0.18.3 (tag v0.18.3, sha256 cf2441b7…a16e): livello di sicurezza nelle Impostazioni, CSP rigida. Provato prima del push: `brew style`, `brew audit --formula`, `brew fetch -s`. README: 0.18.3.
 - unraid-drive 1.5.6,51 (sha256 2f7d0246…981c, DMG firmato Developer ID G2 e notarizzato): release di sicurezza. Provato prima del push: `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito. README: 1.5.6 (build 51).

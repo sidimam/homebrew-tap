@@ -1,8 +1,8 @@
 class UnraidGateway < Formula
   desc "Authenticated file API and Unraid GraphQL proxy for the Unraid Drive app"
   homepage "https://github.com/sidimam/unraid-gateway"
-  url "https://github.com/sidimam/unraid-gateway/archive/refs/tags/v0.18.3.tar.gz"
-  sha256 "cf2441b75483bdd6e1feeb3487214a099edb801cbf0c1b03780922a20008a16e"
+  url "https://github.com/sidimam/unraid-gateway/archive/refs/tags/v0.18.4.tar.gz"
+  sha256 "8aad386eae0eabb4c4ef6d6790a3f95eb3d71f51b6654aa457fd95630e9e4c62"
   license "MIT"
   head "https://github.com/sidimam/unraid-gateway.git", branch: "main"
 
