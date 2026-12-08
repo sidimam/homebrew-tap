@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-12-08
+- unraid-drive 1.5.7,52 (sha256 81306d42…25b8, DMG firmato Developer ID G2 e notarizzato): memoria in uso corretta (totale − disponibile) e dashboard tradotta. Provato prima del push: cask copiato nella copia del tap di brew, `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito; sha dell'asset scaricato da GitHub uguale a quello locale. README: 1.5.7 (build 52); link al changelog dell'app corretto (`blob/main/changelog.md`).
+
 ## 2026-12-07
 - unraid-gateway 0.18.5 (tag v0.18.5, sha256 bafc0c43…842e): memoria in uso calcolata come totale − disponibile. Provato prima del push: `brew style`. README e wiki: 0.18.5.
 - unraid-gateway 0.18.4 (tag v0.18.4, sha256 8aad386e…4c62): riepilogo del livello di sicurezza per Homepage (`GET /api/sicurezza/riepilogo`). Provato prima del push: `brew style`, `brew audit --formula`. README e wiki: 0.18.4.
