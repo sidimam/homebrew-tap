@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-12-18
+- amule-remote 1.5.4,32 (sha256 c1ad992d…44ff, DMG firmato Developer ID G2 e notarizzato): copertine, giudizi e «già scaricato» nella ricerca dal servizio facoltativo amule-info. Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.4 (32), `spctl`: Notarized Developer ID), poi disinstallato e tap ripristinato; `brew style` senza avvisi, `brew audit --cask` pulito. README: versione 1.5.4 (build 32).
+
 ## 2026-12-08
 - unraid-drive 1.5.7,52 (sha256 81306d42…25b8, DMG firmato Developer ID G2 e notarizzato): memoria in uso corretta (totale − disponibile) e dashboard tradotta. Provato prima del push: cask copiato nella copia del tap di brew, `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito; sha dell'asset scaricato da GitHub uguale a quello locale. README: 1.5.7 (build 52); link al changelog dell'app corretto (`blob/main/changelog.md`).
 
