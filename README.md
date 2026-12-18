@@ -4,7 +4,7 @@ Homebrew tap for the Mac builds of [aMule Remote](https://github.com/sidimam/Amu
 
 | Package | Type | Version | Install |
 |---|---|---|---|
-| [aMule Remote](https://github.com/sidimam/homebrew-tap/wiki/aMule-Remote) — remote control for an aMule (`amuled`) server | cask | 1.5.4 (build 32) | `brew install --cask sidimam/tap/amule-remote` |
+| [aMule Remote](https://github.com/sidimam/homebrew-tap/wiki/aMule-Remote) — remote control for an aMule (`amuled`) server | cask | 1.5.5 (build 33) | `brew install --cask sidimam/tap/amule-remote` |
 | [Unraid Drive](https://github.com/sidimam/homebrew-tap/wiki/Unraid-Drive) — Unraid shares in the Finder sidebar, menu bar panel | cask | 1.5.7 (build 52) | `brew install --cask sidimam/tap/unraid-drive` |
 | [unraid-gateway](https://github.com/sidimam/homebrew-tap/wiki/unraid-gateway) — authenticated file API and Unraid API proxy | formula | 0.18.5 | `brew install sidimam/tap/unraid-gateway` |
 

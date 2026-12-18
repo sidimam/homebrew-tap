@@ -5,6 +5,7 @@ senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, pe
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
 ## 2026-12-18
+- amule-remote 1.5.5,33 (sha256 f4869530…5d71a, DMG firmato Developer ID G2 e notarizzato): categoria del download scelta dal tipo di file nella ricerca. Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.5), `brew style` senza avvisi, poi disinstallato e tap ripristinato. README: versione 1.5.5 (build 33).
 - amule-remote 1.5.4,32 (sha256 c1ad992d…44ff, DMG firmato Developer ID G2 e notarizzato): copertine, giudizi e «già scaricato» nella ricerca dal servizio facoltativo amule-info. Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.4 (32), `spctl`: Notarized Developer ID), poi disinstallato e tap ripristinato; `brew style` senza avvisi, `brew audit --cask` pulito. README: versione 1.5.4 (build 32).
 
 ## 2026-12-08
