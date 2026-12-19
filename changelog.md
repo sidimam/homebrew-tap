@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-12-19
+- unraid-drive 1.5.8,53 (sha256 48f17c7e…ee3e, DMG firmato Developer ID G2 e notarizzato): Impostazioni come quelle di sistema (argomenti e pagine su iPhone, due colonne su iPad/Vision Pro/Mac, spiegazioni dietro la (i)). Provato prima del push: cask copiato nella copia del tap di brew, `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito; sha dell'asset scaricato da GitHub uguale a quello locale. README: 1.5.8 (build 53).
+
 ## 2026-12-18
 - amule-remote 1.5.5,33 (sha256 f4869530…5d71a, DMG firmato Developer ID G2 e notarizzato): categoria del download scelta dal tipo di file nella ricerca. Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.5), `brew style` senza avvisi, poi disinstallato e tap ripristinato. README: versione 1.5.5 (build 33).
 - amule-remote 1.5.4,32 (sha256 c1ad992d…44ff, DMG firmato Developer ID G2 e notarizzato): copertine, giudizi e «già scaricato» nella ricerca dal servizio facoltativo amule-info. Provato prima del push: cask copiato nella copia del tap di brew, `brew install --cask --appdir=<cartella di prova>` (installata 1.5.4 (32), `spctl`: Notarized Developer ID), poi disinstallato e tap ripristinato; `brew style` senza avvisi, `brew audit --cask` pulito. README: versione 1.5.4 (build 32).
