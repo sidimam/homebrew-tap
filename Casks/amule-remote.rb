@@ -1,6 +1,6 @@
 cask "amule-remote" do
-  version "1.5.5,33"
-  sha256 "f486953034839be1475c0a17f4f234b5d0af6f31f089f50e80ce93c4f5e5d71a"
+  version "1.5.8,39"
+  sha256 "bb1a3f09bf98052ae3758916fa40659cf30dd1fe42223bed4f557a0fe69c4cb6"
 
   url "https://github.com/sidimam/AmuleRemote/releases/download/v#{version.csv.first}-build#{version.csv.second}/aMuleRemote-macOS.dmg"
   name "aMule Remote"
