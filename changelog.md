@@ -4,6 +4,9 @@ Una voce per ogni modifica, la più recente in alto, raggruppate per giorno. Ser
 senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, perché, dove, come è stato provato).
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
+## 2026-12-22
+- unraid-drive 1.5.9,54 (sha256 80b4ea2d…c621, DMG firmato Developer ID G2 e notarizzato): app Mac nativa (barra laterale come il Finder, Impostazioni in finestra, pannello della barra dei menu più pulito, finestra Attività) e pagina Stato. Provato prima del push: cask copiato nella copia del tap di brew, `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito; sha dell'asset scaricato da GitHub uguale a quello locale. README: 1.5.9 (build 54).
+
 ## 2026-12-19
 - unraid-drive 1.5.8,53 (sha256 48f17c7e…ee3e, DMG firmato Developer ID G2 e notarizzato): Impostazioni come quelle di sistema (argomenti e pagine su iPhone, due colonne su iPad/Vision Pro/Mac, spiegazioni dietro la (i)). Provato prima del push: cask copiato nella copia del tap di brew, `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito; sha dell'asset scaricato da GitHub uguale a quello locale. README: 1.5.8 (build 53).
 
