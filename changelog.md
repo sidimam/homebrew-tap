@@ -5,6 +5,7 @@ senza rileggere le conversazioni: ogni commit aggiunge qui la sua voce (cosa, pe
 Le voci fino al 16/11/2026 sono ricostruite dalla storia git (messaggio del commit e hash).
 
 ## 2026-12-22
+- unraid-drive 1.5.9,55 (sha256 87ac338f…9793, Developer ID G2, notarizzato): correzione Mac, Impostazioni › Aiuto e novità riapre la guida. Provato prima del push: `brew style`, `brew fetch --cask --force` e `brew audit --cask` puliti, sha dell'asset GitHub uguale al locale, poi `brew upgrade --cask` sul Mac. README: 1.5.9 (build 55).
 - unraid-drive 1.5.9,54 (sha256 80b4ea2d…c621, DMG firmato Developer ID G2 e notarizzato): app Mac nativa (barra laterale come il Finder, Impostazioni in finestra, pannello della barra dei menu più pulito, finestra Attività) e pagina Stato. Provato prima del push: cask copiato nella copia del tap di brew, `brew style` senza avvisi, `brew fetch --cask --force` (checksum ok), `brew audit --cask` pulito; sha dell'asset scaricato da GitHub uguale a quello locale. README: 1.5.9 (build 54).
 
 ## 2026-12-19

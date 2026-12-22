@@ -1,6 +1,6 @@
 cask "unraid-drive" do
-  version "1.5.9,54"
-  sha256 "80b4ea2dac57884f59dbcd79d45e7f16f69dd76738d86ac4a2bffeba0085c621"
+  version "1.5.9,55"
+  sha256 "87ac338f2da2e768d218eb0bae710fb64c19a77743cceb4908d29eed4b6e9793"
 
   url "https://github.com/sidimam/unraid-drive/releases/download/v#{version.csv.first}-build#{version.csv.second}/Unraid-Drive-macOS.dmg"
   name "Unraid Drive"
